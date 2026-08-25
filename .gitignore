@@ -1,0 +1,25 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Vector database
+db/
+
+# Generated files
+dist/
+build/
+rag-frontend_files/
+*.html
+
+# Large/copyrighted source documents
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
